@@ -25,11 +25,11 @@ Martens and Van Gaeveren described how to collect these files through data donat
 
 With our donation flow, it is easy for participants to donate their data to researchers:
 
-1.       Switch on "Share Across Devices" in the Screen Time settings of both iPhone and Mac, at the start of the study.
-2.       Use both devices as usual. In the Tilburg study this lasts at least a week, until the participant is asked to donate their data.
-3.       Collect two items from the \~/Library/Biome folder on the Mac: the file sync.db and a zip of the folder App.InFocus.
-4.       Select both on the donation page, which turns them into a readable table.
-5.       Review the table, delete rows if needed, and choose whether to donate.
+1. Switch on "Share Across Devices" in the Screen Time settings of both iPhone and Mac, at the start of the study.
+2. Use both devices as usual. In the Tilburg study this lasts at least a week, until the participant is asked to donate their data.
+3. Collect two items from the \~/Library/Biome folder on the Mac: the file sync.db and a zip of the folder App.InFocus.
+4. Select both on the donation page, which turns them into a readable table.
+5. Review the table, delete rows if needed, and choose whether to donate.
 
 ## What researchers get
 
