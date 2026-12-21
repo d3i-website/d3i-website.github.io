@@ -5,7 +5,7 @@ summary: |-
   How do people really use their devices? For researchers, that is surprisingly hard to find out. Access to the underlying data on digital technology use remains limited, and Apple makes it harder still: Apple does not let iPhone apps record what happens in other apps, so studying how people use their devices is not easy.
 
   Matti Vuorre and David Vandemeulebroucke of Tilburg University found a creative way around it. Their participants donate a log that is already on their Mac, and that log covers their iPhone too. We built the donation flow for it, based on a method developed by Marijn Martens and Kyle Van Gaeveren of Ghent University.
-image: ''
+image: /assets/images/illustrations/file-sync.svg
 image_alt: ''
 external_url: ''
 layout: page
@@ -21,15 +21,11 @@ Martens and Van Gaeveren described how to collect these files through data donat
 
 With our donation flow, it is easy for participants to donate their data to researchers:
 
-1.       Switch on "Share Across Devices" in the Screen Time settings of both iPhone and Mac, at the start of the study.
-
-2.       Use both devices as usual. In the Tilburg study this lasts at least a week, until the participant is asked to donate their data.
-
-3.       Collect two items from the \~/Library/Biome folder on the Mac: the file sync.db and a zip of the folder App.InFocus.
-
-4.       Select both on the donation page, which turns them into a readable table.
-
-5.       Review the table, delete rows if needed, and choose whether to donate.
+1.       Switch on "Share Across Devices" in the Screen Time settings of both iPhone and Mac, at the start of the study.
+2.       Use both devices as usual. In the Tilburg study this lasts at least a week, until the participant is asked to donate their data.
+3.       Collect two items from the \~/Library/Biome folder on the Mac: the file sync.db and a zip of the folder App.InFocus.
+4.       Select both on the donation page, which turns them into a readable table.
+5.       Review the table, delete rows if needed, and choose whether to donate.
 
 ## What researchers get
 
@@ -40,7 +36,7 @@ The result is one table per participant, with a row for every time an app came i
 | 2026-11-03 08:14:49 | 0 | net.whatsapp.WhatsApp | 2 (iPhone) |
 | 2026-11-03 08:15:02 | 1 | com.apple.Safari | 4 (Mac) |
 | 2026-11-03 08:20:42 | 0 | com.apple.Safari | 4 (Mac) |
- 
+
 From this, researchers can work out how long apps are used, and how use moves between apps and between phones and computers. What the table does not show is what someone read, typed or watched.
 
 **Before you start:** participants need a Mac and an iPhone linked to the same Apple ID, running at least macOS 26 and iOS 26, and the files go back 28 days at most. Apple can change how it stores these data, so test the flow shortly before data collection.
