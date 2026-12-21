@@ -11,6 +11,10 @@ external_url: ''
 layout: page
 ---
 
+How do people really use their devices? For researchers, that is surprisingly hard to find out. Access to the underlying data on digital technology use remains limited, and Apple makes it harder still: Apple does not let iPhone apps record what happens in other apps, so studying how people use their devices is not easy.
+
+Matti Vuorre and David Vandemeulebroucke of Tilburg University found a creative way around it. Their participants donate a log that is already on their Mac, and that log covers their iPhone too. We built the donation flow for it, based on a method developed by Marijn Martens and Kyle Van Gaeveren of Ghent University.
+
 ## The trick: a Mac that sees your iPhone
 
 Many data donation studies start with a data package that users download from a platform such as Instagram or TikTok. With iPhones and other Apple products, that route is closed: Apple leaves detailed app use out of the data people can request. But there is a way in. When Screen Time is shared between devices, a Mac keeps a record of which app is in use on both the Mac and the iPhone.
